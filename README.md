@@ -18,9 +18,16 @@ Translation by **Surematu88**, with AI assistance (Claude).
 - Memory card messages and save screens.
 - Redesigned title screen and 20 loading screens.
 
+## Screenshots
+
 | | |
 |---|---|
-| ![Loading screen](capturas/loading_screen.png) | ![Controls](capturas/controls.png) |
+| ![Briefing room](capturas/briefing_earth.png) | ![Briefing room](capturas/briefing_emergency.png) |
+| ![Briefing room](capturas/briefing_valkyrie.png) | ![In-flight radio subtitles](capturas/radio_subtitles.png) |
+
+**Control screens**
+
+<img src="capturas/controls.png" width="800" alt="Control screens">
 
 ## What you need
 
