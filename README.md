@@ -16,7 +16,7 @@ Translation by **Surematu88**, with AI assistance (Claude).
 - Menus, options, stage select with episode titles and descriptions, records and card collection.
 - Control screens for TYPE A, B and C (FIGHTER, GERWALK and BATTROID).
 - Memory card messages and save screens.
-- Redesigned title screen and 20 loading screens.
+- Redesigned title screen and 21 loading screens.
 
 ## Screenshots
 
@@ -42,22 +42,22 @@ If your ISO doesn't match these values, the patch won't apply.
 
 ## How to apply the patch
 
-Download `Macross_PS2_English_v1.0.xdelta` from the **Releases** section of this repository.
+Download `Macross_PS2_English_v2.xdelta` from the **Releases** section of this repository.
 
 ### Windows (Delta Patcher)
 
 1. Open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. Under **Original file**, select the Japanese ISO.
-3. Under **XDelta patch**, select `Macross_PS2_English_v1.0.xdelta`.
+3. Under **XDelta patch**, select `Macross_PS2_English_v2.xdelta`.
 4. Click **Apply patch**.
 
 ### Linux, macOS or Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v1.0.xdelta "Macross (English).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v2.xdelta "Macross (English).iso"
 ```
 
-The resulting ISO is 1,496,018,944 bytes and its MD5 is `818d709cc7eb9ba48744a3b76f4db48c`.
+The resulting ISO is 1,496,201,216 bytes and its MD5 is `e41ba82a8dbca8e09d046e7961b64679`.
 
 ## Work done
 
@@ -78,7 +78,7 @@ The images were redesigned from the game's originals, staying faithful to them.
 <img src="art/loading_screens/LOAD_13.png" width="320" alt="Loading screen">
 <img src="art/loading_screens/LOAD_14.png" width="320" alt="Loading screen">
 
-All images are in the [art](art/) folder. The 20 final loading screens are in [art/loading_screens](art/loading_screens/) (1024x768). To put them back into the game use [tools/loading_screens.py](tools/loading_screens.py) (details in [FORMAT.md](tools/FORMAT.md)).
+All images are in the [art](art/) folder. The 21 final loading screens are in [art/loading_screens](art/loading_screens/) (1024x768). To put them back into the game use [tools/loading_screens.py](tools/loading_screens.py) (details in [FORMAT.md](tools/FORMAT.md)).
 
 **256x256 cover for PSBBN/OPL:** [art/cover/SLPM_654.05.png](art/cover/SLPM_654.05.png). With the PSBBN Definitive Project installer, copy it to `icons/art/SLPM_654.05.png` inside the project folder before installing or syncing games; the installer uses it as the game's cover in PSBBN and does not download another one.
 

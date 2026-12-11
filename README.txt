@@ -17,19 +17,19 @@ If your ISO doesn't match these values, the patch won't apply.
 
 RESULTING ISO
 -------------
-Size:   1,496,018,944 bytes
-MD5:    818d709cc7eb9ba48744a3b76f4db48c
+Size:   1,496,201,216 bytes
+MD5:    e41ba82a8dbca8e09d046e7961b64679
 
 HOW TO APPLY THE PATCH
 ----------------------
 Windows (Delta Patcher):
   1. Open Delta Patcher.
   2. "Original file": select the Japanese ISO.
-  3. "XDelta patch": select Macross_PS2_English_v1.0.xdelta.
+  3. "XDelta patch": select Macross_PS2_English_v2.xdelta.
   4. Click "Apply patch". Uncheck "Backup original file" first if you don't want a copy.
 
 Linux / macOS / Windows (xdelta3 in a terminal):
-  xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v1.0.xdelta "Macross (English).iso"
+  xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v2.xdelta "Macross (English).iso"
 
 WORK DONE
 ---------
