@@ -71,7 +71,7 @@ The resulting ISO is 1,496,018,944 bytes and its MD5 is `818d709cc7eb9ba48744a3b
 - A disabled game feature was found and re-enabled to show the in-flight radio dialogue as subtitles; their position was also adjusted and the background strip improved for better readability, without clashing with the HUD.
 - Executable (ELF) modified to insert the text.
 
-**Internal HDD and USB:** the same base was tested on a real PS2 with Neutrino v1.9.0-beta3-19-g603b9ba, which boots correctly from both the internal HDD and USB ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
+**Internal HDD and USB:** tested on a real PS2 with Neutrino v1.9.0-beta3-19-g603b9ba, which boots correctly from both the internal HDD and USB ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ## Artwork
 
@@ -88,7 +88,8 @@ All images are in the [arte](arte/) folder. The 20 final loading screens are in 
 
 ## Status
 
-- Tested on **PCSX2**.
+- Tested on **PCSX2 2.8.2**.
+- Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino v1.9.0-beta3-19-g603b9ba**.
 
 Want to translate it into another language? See the [tools and guide](herramientas/FORMATO.md#english).
 
