@@ -25,10 +25,6 @@ Translation by **Surematu88**, with AI assistance (Claude).
 | ![Briefing room](capturas/briefing_earth.png) | ![Briefing room](capturas/briefing_emergency.png) |
 | ![Briefing room](capturas/briefing_valkyrie.png) | ![In-flight radio subtitles](capturas/radio_subtitles.png) |
 
-**Control screens**
-
-<img src="capturas/controls.png" width="800" alt="Control screens">
-
 ## What you need
 
 This patch **does not include the game**. You need your own copy of the Japanese ISO:
