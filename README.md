@@ -75,7 +75,7 @@ The images were redesigned from the game's originals, staying faithful to them.
 <img src="arte/pantallas_carga/LOAD_30.png" width="320" alt="Loading screen">
 <img src="arte/pantallas_carga/LOAD_37.png" width="320" alt="Loading screen">
 
-All images are in the [arte](arte/) folder. The 20 final loading screens are in [arte/pantallas_carga](arte/pantallas_carga/) (1024x768). To put them back into the game use [herramientas/cargas.py](herramientas/cargas.py) (details in [FORMATO.md](herramientas/FORMATO.md), in Spanish).
+All images are in the [arte](arte/) folder. The 20 final loading screens are in [arte/pantallas_carga](arte/pantallas_carga/) (1024x768). To put them back into the game use [herramientas/cargas.py](herramientas/cargas.py) (details in [FORMATO.md](herramientas/FORMATO.md#english)).
 
 **256x256 cover for PSBBN/OPL:** [arte/portada/SLPM_654.05.png](arte/portada/SLPM_654.05.png). With the PSBBN Definitive Project installer, copy it to `icons/art/SLPM_654.05.png` inside the project folder before installing or syncing games; the installer uses it as the game's cover in PSBBN and does not download another one.
 
@@ -83,7 +83,7 @@ All images are in the [arte](arte/) folder. The 20 final loading screens are in 
 
 - Tested on **PCSX2**.
 
-Want to translate it into another language? See the [tools and guide](herramientas/FORMATO.md) (in Spanish).
+Want to translate it into another language? See the [tools and guide](herramientas/FORMATO.md#english).
 
 ## Credits
 
