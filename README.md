@@ -6,7 +6,7 @@ English translation of **Chou Jikuu Yousai Macross** (超時空要塞マクロ�
 
 Translation by **Surematu88**, with AI assistance (Claude).
 
-![Title screen](capturas/title_screen.png)
+![Title screen](screenshots/title_screen.png)
 
 **About this project:** I made this translation because I love the Macross saga, and this game was only released in Japan. After the Spanish version, I wanted English-speaking fans to be able to enjoy it too. I hope you like it!
 
@@ -22,8 +22,8 @@ Translation by **Surematu88**, with AI assistance (Claude).
 
 | | |
 |---|---|
-| ![Briefing room](capturas/briefing_earth.png) | ![Briefing room](capturas/briefing_emergency.png) |
-| ![Briefing room](capturas/briefing_valkyrie.png) | ![In-flight radio subtitles](capturas/radio_subtitles.png) |
+| ![Briefing room](screenshots/briefing_earth.png) | ![Briefing room](screenshots/briefing_emergency.png) |
+| ![Briefing room](screenshots/briefing_valkyrie.png) | ![In-flight radio subtitles](screenshots/radio_subtitles.png) |
 
 ## What you need
 
@@ -73,21 +73,21 @@ The resulting ISO is 1,496,018,944 bytes and its MD5 is `818d709cc7eb9ba48744a3b
 
 The images were redesigned from the game's originals, staying faithful to them.
 
-<img src="arte/pantallas_carga/LOAD_10.png" width="320" alt="Loading screen">
-<img src="arte/pantallas_carga/LOAD_12.png" width="320" alt="Loading screen">
-<img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Loading screen">
-<img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Loading screen">
+<img src="art/loading_screens/LOAD_10.png" width="320" alt="Loading screen">
+<img src="art/loading_screens/LOAD_12.png" width="320" alt="Loading screen">
+<img src="art/loading_screens/LOAD_13.png" width="320" alt="Loading screen">
+<img src="art/loading_screens/LOAD_14.png" width="320" alt="Loading screen">
 
-All images are in the [arte](arte/) folder. The 20 final loading screens are in [arte/pantallas_carga](arte/pantallas_carga/) (1024x768). To put them back into the game use [herramientas/cargas.py](herramientas/cargas.py) (details in [FORMATO.md](herramientas/FORMATO.md#english)).
+All images are in the [art](art/) folder. The 20 final loading screens are in [art/loading_screens](art/loading_screens/) (1024x768). To put them back into the game use [tools/loading_screens.py](tools/loading_screens.py) (details in [FORMAT.md](tools/FORMAT.md)).
 
-**256x256 cover for PSBBN/OPL:** [arte/portada/SLPM_654.05.png](arte/portada/SLPM_654.05.png). With the PSBBN Definitive Project installer, copy it to `icons/art/SLPM_654.05.png` inside the project folder before installing or syncing games; the installer uses it as the game's cover in PSBBN and does not download another one.
+**256x256 cover for PSBBN/OPL:** [art/cover/SLPM_654.05.png](art/cover/SLPM_654.05.png). With the PSBBN Definitive Project installer, copy it to `icons/art/SLPM_654.05.png` inside the project folder before installing or syncing games; the installer uses it as the game's cover in PSBBN and does not download another one.
 
 ## Status
 
 - Tested on **PCSX2 2.8.2**.
 - Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino v1.9.0-beta3-19-g603b9ba**.
 
-Want to translate it into another language? See the [tools and guide](herramientas/FORMATO.md#english).
+Want to translate it into another language? See the [tools and guide](tools/FORMAT.md).
 
 ## Credits
 

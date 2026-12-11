@@ -1,0 +1,283 @@
+{
+ "_note": "Parameters of the translation pipeline for Chou Jikuu Yousai Macross (SLPM-654.05). Hex numbers are written as strings '0x...'. See FORMAT.md.",
+ "executable": {
+  "name": "SLPM_654.05",
+  "load_address": "0x100000",
+  "elf_header": "0x80",
+  "half_width_advance_px": 8,
+  "code_cave": "0x23b250",
+  "width_table": "0x23b300",
+  "strings": [
+   "3b7c00",
+   "3b7c10",
+   "3b7c28",
+   "3b7c38",
+   "3c8590",
+   "3c85c0",
+   "3c85f0",
+   "3c8660",
+   "3c8730",
+   "3c8780",
+   "3c8880",
+   "3c8990",
+   "3c8a00",
+   "3c8ab0",
+   "3c8b60",
+   "3c8b80",
+   "3c8ba0",
+   "3c8c20",
+   "3c8cc0",
+   "3c8d20",
+   "3c8dd0",
+   "3c8e10",
+   "3c8e60",
+   "3c8f20",
+   "3c8f50",
+   "3c9010",
+   "3c9040",
+   "3c91e0",
+   "3c9230",
+   "3c9280",
+   "3c92b0",
+   "3c92f0",
+   "3c93b0",
+   "3c9410",
+   "3c9470",
+   "3c94b0",
+   "3c94f0",
+   "3c95c0",
+   "3c9600",
+   "3c9640",
+   "3c9700",
+   "3c9750",
+   "3c97e0",
+   "3c98e0",
+   "3c99f0",
+   "3ca250",
+   "3ca2d0",
+   "3ca380",
+   "3ca400",
+   "3ca4b0",
+   "3ca550",
+   "3ca5b0",
+   "3ca750",
+   "3ca850",
+   "3ca9a0",
+   "3ca9c8",
+   "3ca9e8",
+   "3caa50",
+   "3caa88",
+   "3caae0",
+   "3cab08",
+   "3cab18",
+   "3cab28",
+   "3cab38",
+   "3cab48",
+   "3cab58",
+   "3cbb90",
+   "3cbbb0",
+   "3cbbe0",
+   "3cbc10"
+  ],
+  "forbidden_strings": [
+   "3b7c98"
+  ]
+ },
+ "font": {
+  "file": "CRSDAT.MRG",
+  "offset": "0x3ecd8",
+  "bytes_per_glyph": 200,
+  "single_byte_glyph_base": "0x12f7",
+  "space_px": 5,
+  "spacing_px": 1,
+  "map": {},
+  "ellipsis": "|"
+ },
+ "bootdat": {
+  "file": "BOOTDAT.CMP",
+  "decompressed_limit": "0x50000",
+  "boxes": {
+   "0": [
+    57,
+    2
+   ],
+   "1": [
+    55,
+    2
+   ],
+   "2": [
+    57,
+    2
+   ],
+   "4": [
+    70,
+    3
+   ]
+  },
+  "radio_single_paragraph": true,
+  "enable_radio_text": true,
+  "patches": [
+   {
+    "name": "hud_sprites",
+    "enabled": false,
+    "description": "Rectangles (u0,v0,u1,v1 as int16) of sprites 0x76 (autopilot) and 0x77 (DEMO) in the HUD texture in FLT_DATA.CMP. 0x76 is widened to 216 px and 0x77 moves to a free spot. Only if you redo that texture. Found by content because the text shifts the offsets.",
+    "find": "0000bc009200ce009300bc00d800ce00",
+    "replace": "0000bc00d800ce00b400ed00f900ff00"
+   }
+  ]
+ },
+ "exe_patches": [
+  {
+   "name": "ascii_centering",
+   "enabled": true,
+   "description": "The game centers mission objectives and pause help by measuring 10.5 px per letter; with the 8 px advance, the constant 10.5 (lui 0x4128) is changed to 8.0 (0x4100).",
+   "changes": [
+    {
+     "offset": "0x78124",
+     "original": "2841",
+     "new": "0041"
+    },
+    {
+     "offset": "0x7f27c",
+     "original": "2841",
+     "new": "0041"
+    },
+    {
+     "offset": "0x7f580",
+     "original": "2841",
+     "new": "0041"
+    }
+   ]
+  },
+  {
+   "name": "radio_strip",
+   "enabled": true,
+   "description": "In-flight radio box (navi_dispWinMsg mode 0) as a 440x44 strip at x=24, y=220 (2 lines of 55). Must match bootdat.boxes['1'].",
+   "changes": [
+    {
+     "offset": "0x91b28",
+     "original": "8c43",
+     "new": "dc43"
+    },
+    {
+     "offset": "0x91b38",
+     "original": "3443",
+     "new": "c041"
+    },
+    {
+     "offset": "0x91b40",
+     "original": "8f43",
+     "new": "5c43"
+    },
+    {
+     "offset": "0x91b4c",
+     "original": "b042",
+     "new": "3042"
+    }
+   ]
+  },
+  {
+   "name": "radio_alpha",
+   "enabled": true,
+   "description": "Transparency of the text box background (MSP_InitMsgSys, li v0,0x40): 0x40 original, 0x14 more transparent.",
+   "changes": [
+    {
+     "offset": "0x91810",
+     "original": "4000",
+     "new": "1400"
+    }
+   ]
+  },
+  {
+   "name": "title_no_veil",
+   "enabled": true,
+   "description": "Removes the dark veil over the title screen background (menu_DispTitleBg: jal UTL_TransScreen -> nop). Only useful if you change the title video.",
+   "changes": [
+    {
+     "offset": "0x83508",
+     "original": "2c89",
+     "new": "0000"
+    },
+    {
+     "offset": "0x8350a",
+     "original": "060c",
+     "new": "0000"
+    }
+   ]
+  },
+  {
+   "name": "hud_labels_bottom_es",
+   "enabled": false,
+   "description": "Spanish version layout: moves the HUD labels (autopilot, you have control, out of area) to the bottom, centered (y=414), sized for the wider Spanish labels. Disabled here; the English version uses hud_labels_bottom.",
+   "changes": [
+    {
+     "offset": "0x740b8",
+     "original": "6c9781c79242023c00008244",
+     "new": "5443023c00608244cf43023c"
+    },
+    {
+     "offset": "0x740d0",
+     "original": "010b0046",
+     "new": "00688244"
+    },
+    {
+     "offset": "0x7729c",
+     "original": "6c9781c7d242023c000082447a00042468978dc7107a060c010b0046",
+     "new": "5743023c00608244cf43023c7a00042400688244107a060c00000000"
+    },
+    {
+     "offset": "0x77294",
+     "original": "0a008010",
+     "new": "09008010"
+    },
+    {
+     "offset": "0x772bc",
+     "original": "000000007a43023c68978dc7",
+     "new": "cf43013c7a43023c00688144"
+    },
+    {
+     "offset": "0x740ec",
+     "original": "6c9781c7f242023c000082447b000424107a060c010b0046",
+     "new": "4743023c00608244cf43023c7b000424107a060c00688244"
+    }
+   ]
+  },
+  {
+   "name": "hud_labels_bottom",
+   "enabled": true,
+   "description": "Like the Spanish version: AUTO PILOT, YOU HAVE CONTROL, RETURN TO AREA and AREA OVER at the bottom (y=414) so they don't clash with the radio strip; MISSION and MISSILE stay at the top. AUTO PILOT centered with its original width (146 px, x=247).",
+   "changes": [
+    {
+     "offset": "0x740b8",
+     "original": "6c9781c79242023c00008244",
+     "new": "7743023c00608244cf43023c"
+    },
+    {
+     "offset": "0x740d0",
+     "original": "010b0046",
+     "new": "00688244"
+    },
+    {
+     "offset": "0x7729c",
+     "original": "6c9781c7d242023c000082447a00042468978dc7107a060c010b0046",
+     "new": "5743023c00608244cf43023c7a00042400688244107a060c00000000"
+    },
+    {
+     "offset": "0x77294",
+     "original": "0a008010",
+     "new": "09008010"
+    },
+    {
+     "offset": "0x772bc",
+     "original": "000000007a43023c68978dc7",
+     "new": "cf43013c7a43023c00688144"
+    },
+    {
+     "offset": "0x740ec",
+     "original": "6c9781c7f242023c000082447b000424107a060c010b0046",
+     "new": "4743023c00608244cf43023c7b000424107a060c00688244"
+    }
+   ]
+  }
+ ]
+}
