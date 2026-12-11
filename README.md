@@ -71,9 +71,9 @@ The resulting ISO is 1,496,018,944 bytes and its MD5 is `818d709cc7eb9ba48744a3b
 The images were redesigned from the game's originals, staying faithful to them.
 
 <img src="arte/pantallas_carga/LOAD_10.png" width="320" alt="Loading screen">
-<img src="arte/pantallas_carga/LOAD_20.png" width="320" alt="Loading screen">
-<img src="arte/pantallas_carga/LOAD_30.png" width="320" alt="Loading screen">
-<img src="arte/pantallas_carga/LOAD_37.png" width="320" alt="Loading screen">
+<img src="arte/pantallas_carga/LOAD_12.png" width="320" alt="Loading screen">
+<img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Loading screen">
+<img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Loading screen">
 
 All images are in the [arte](arte/) folder. The 20 final loading screens are in [arte/pantallas_carga](arte/pantallas_carga/) (1024x768). To put them back into the game use [herramientas/cargas.py](herramientas/cargas.py) (details in [FORMATO.md](herramientas/FORMATO.md#english)).
 
