@@ -12,7 +12,7 @@ Translation by **Surematu88**, with AI assistance (Claude).
 
 ## What's new in v3
 
-- Loading screens compressed to improve loading times on a real PS2 with Neutrino: all 21 now weigh less than the game's originals, and loading on console is as fast as on the emulator.
+- Improved compression of the loading screens, as there was some slowness in transitions on real hardware.
 
 ## What's included
 
@@ -71,7 +71,7 @@ The resulting ISO is 1,254,105,088 bytes and its MD5 is `f22a78f2bd226640a59f628
 - A disabled game feature was found and re-enabled to show the in-flight radio dialogue as subtitles; their position was also adjusted and the background strip improved for better readability, without clashing with the HUD.
 - Executable (ELF) modified to insert the text.
 
-**Internal HDD and USB:** works with Neutrino built from the **master** branch (v1.9.0-beta3-19-g603b9ba or later), which boots from both the internal HDD and USB. Stable Neutrino releases from 1.8 onwards work over USB only ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
+**Internal HDD and USB:** from the internal HDD it works with Neutrino from the **master** branch (v1.9.0-beta3-19-g603b9ba or later); over USB it also works with stable releases from 1.8 onwards ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ## Artwork
 
