@@ -10,10 +10,6 @@ Translation by **Surematu88**, with AI assistance (Claude).
 
 **About this project:** I made this translation because I love the Macross saga, and this game was only released in Japan. After the Spanish version, I wanted English-speaking fans to be able to enjoy it too. I hope you like it!
 
-## What's new in v3
-
-- Improved compression of the loading screens, as there was some slowness in transitions on real hardware.
-
 ## What's included
 
 - Story dialogue, briefings and in-flight radio (with subtitles), translated directly from Japanese.
@@ -46,22 +42,22 @@ If your ISO doesn't match these values, the patch won't apply.
 
 ## How to apply the patch
 
-Download `Macross_PS2_English_v3.xdelta` from the **Releases** section of this repository.
+Download `Macross_PS2_English_v2.xdelta` from the **Releases** section of this repository.
 
 ### Windows (Delta Patcher)
 
 1. Open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. Under **Original file**, select the Japanese ISO.
-3. Under **XDelta patch**, select `Macross_PS2_English_v3.xdelta`.
+3. Under **XDelta patch**, select `Macross_PS2_English_v2.xdelta`.
 4. Click **Apply patch**.
 
 ### Linux, macOS or Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v3.xdelta "Macross (English).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v2.xdelta "Macross (English).iso"
 ```
 
-The resulting ISO is 1,254,105,088 bytes and its MD5 is `f22a78f2bd226640a59f628ed90974a6`.
+The resulting ISO is 1,496,201,216 bytes and its MD5 is `e41ba82a8dbca8e09d046e7961b64679`.
 
 ## Work done
 
@@ -71,7 +67,7 @@ The resulting ISO is 1,254,105,088 bytes and its MD5 is `f22a78f2bd226640a59f628
 - A disabled game feature was found and re-enabled to show the in-flight radio dialogue as subtitles; their position was also adjusted and the background strip improved for better readability, without clashing with the HUD.
 - Executable (ELF) modified to insert the text.
 
-**Internal HDD and USB:** from the internal HDD it works with Neutrino from the **master** branch (v1.9.0-beta3-19-g603b9ba or later); over USB it also works with stable releases from 1.8 onwards ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
+**Internal HDD and USB:** tested on a real PS2 with Neutrino v1.9.0-beta3-19-g603b9ba, which boots correctly from both the internal HDD and USB ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ## Artwork
 
@@ -89,7 +85,7 @@ All images are in the [art](art/) folder. The 21 final loading screens are in [a
 ## Status
 
 - Tested on **PCSX2 2.8.2**.
-- Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino from the master branch**.
+- Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino v1.9.0-beta3-19-g603b9ba**.
 
 Want to translate it into another language? See the [tools and guide](tools/FORMAT.md).
 
