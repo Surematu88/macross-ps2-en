@@ -13,6 +13,7 @@ Translation by **Surematu88**, with AI assistance (Claude).
 ## What's new in v3
 
 - Fixed the ship descriptions on the SELECT FIGHTER screen (Free Battle), which were cut off at the edge of the screen. Ships unlock as you progress through the game.
+- Fixed the lowercase p and q in the text font, whose tails looked cut off (for example, on the memory card screen).
 - Improved compression of the loading screens, as there was some slowness in transitions on real hardware.
 
 ## What's included
@@ -62,7 +63,7 @@ Download `Macross_PS2_English_v3.xdelta` from the **Releases** section of this r
 xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_English_v3.xdelta "Macross (English).iso"
 ```
 
-The resulting ISO is 1,254,105,088 bytes and its MD5 is `352a981e195b4972d0b48fbb285610c9`.
+The resulting ISO is 1,254,105,088 bytes and its MD5 is `5ec7d9c05b9bf8e102ad0d459bd9502d`.
 
 ## Work done
 
