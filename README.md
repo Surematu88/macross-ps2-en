@@ -12,7 +12,7 @@ Translation by **Surematu88**, with AI assistance (Claude).
 
 ## 🚀 Next big update: 2-player co-op mode
 
-We are building a split-screen co-op mode from scratch, something the original game never had. It grew out of unfinished leftovers we found in the game files.
+We are building a split-screen co-op mode from scratch, something the original game never had. The game files only had text mentioning players 3 and 4 and an unused screen mode; there was nothing of a co-op mode.
 
 - **Split screen:** each player gets their own camera and HUD.
 - **Your own fighter and controller**, in your own colors from takeoff onward.
