@@ -10,6 +10,20 @@ Translation by **Surematu88**, with AI assistance (Claude).
 
 **About this project:** I made this translation because I love the Macross saga, and this game was only released in Japan. After the Spanish version, I wanted English-speaking fans to be able to enjoy it too. I hope you like it!
 
+## 🚀 Next big update: 2-player co-op mode
+
+We are building a split-screen co-op mode from scratch, something the original game never had. It grew out of unfinished leftovers we found in the game files.
+
+- **Split screen:** each player gets their own camera and HUD.
+- **Your own fighter and controller**, in your own colors from takeoff onward.
+- **Tougher enemies:** they attack both players.
+
+| ![Co-op mode menu](screenshots/coop/en_1_menu.png) | ![Select fighter P1](screenshots/coop/en_2_select_fighter.png) |
+|---|---|
+| ![Split-screen takeoff](screenshots/coop/en_3_takeoff.png) | ![Split-screen combat](screenshots/coop/en_4_combat.png) |
+
+Still in testing: we are trying out the radio, interactive messages and co-op music. More news soon!
+
 ## What's new in v3
 
 - Fixed the ship descriptions on the SELECT FIGHTER screen (Free Battle), which were cut off at the edge of the screen. Ships unlock as you progress through the game.
