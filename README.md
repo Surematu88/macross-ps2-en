@@ -115,3 +115,9 @@ Want to translate it into another language? See the [tools and guide](tools/FORM
 - Original game: © 1982, 1984, 1987 BIG WEST · © BANDAI 2003 · © SEGA / SEGA-AM2 2003
 
 This is a non-profit fan project. No ISO or game files are distributed: only the patch.
+
+## Support the project
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/surematu88)
+
+This project does not include or distribute the game; donations support the translation work and the improvements built from scratch.
