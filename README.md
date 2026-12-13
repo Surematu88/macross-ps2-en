@@ -22,7 +22,7 @@ We're building a split-screen co-op mode from scratch, something the original ga
 |---|---|
 | ![Split-screen takeoff](screenshots/coop/en_3_takeoff.png) | ![Split-screen combat](screenshots/coop/en_4_combat.png) |
 
-Still in testing: we are trying out the radio, interactive messages and co-op music. More news soon!
+**What's next?** We're still running gameplay tests and tuning everything for the second player: their HUD, their in-game logic and how each half of the screen behaves. We're also working on the radio, player interactions and audio, making sure the PS2 has enough resources for it all. Every step is tested on real PS2 hardware. More news soon!
 
 ## What's new in v3
 
