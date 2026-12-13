@@ -114,7 +114,7 @@ Want to translate it into another language? See the [tools and guide](tools/FORM
 - Translation and testing: **@Surematu88**, with AI assistance (Claude)
 - Original game: © 1982, 1984, 1987 BIG WEST · © BANDAI 2003 · © SEGA / SEGA-AM2 2003
 
-This is a non-profit fan project. No ISO or game files are distributed: only the patch.
+This is a free fan project. No ISO or game files are distributed: only the patch.
 
 ## Support the project
 
